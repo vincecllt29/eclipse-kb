@@ -1,0 +1,103 @@
+{
+  "source": "Ported from the May 2026 knowledge base (eclipse-kb.netlify.app), corrected Dec 2026. Future source of truth: Notion 'Agent FAQ' database.",
+  "categories": [
+    {
+      "id": "events",
+      "title": "Sales and schedule",
+      "items": [
+        { "q": "When is the next sample sale?", "a": "All upcoming sales, with dates, daily hours and addresses, are listed on the Upcoming sales page of this site. Sales are announced first to our mailing list (sign up at eclipsesamplesales.com) and on Instagram @eclipsesamplesale. If a sale is not listed, it has not been announced yet." },
+        { "q": "Where is the sale? What is the address?", "a": "Each sale has its own address, shown on its event page. In Los Angeles, most sales take place at 315 Robertson Blvd, Los Angeles, CA 90048 (West Hollywood). In Florida, current locations are 348 Miracle Mile in Coral Gables, Dania Pointe in Dania Beach, and Mercato in Naples." },
+        { "q": "How long does each sale last?", "a": "Most sales run 5 to 7 days. Exact dates and daily hours are on each event page." },
+        { "q": "Which cities do you hold sales in?", "a": "Eclipse has hosted sales in Los Angeles, New York, Boston, San Diego, San Francisco, Irvine, Newport Beach, Atlanta, Austin, Houston, Washington DC, the Miami area and Naples, as well as online. Upcoming cities are announced on our mailing list and on Instagram @eclipsesamplesale." },
+        { "q": "Will there be a line?", "a": "Lines depend on the brand and its popularity, and are longest on opening day. There are three lines, admitted in this order: VIP members, RSVP holders, then walk-ins. Shopping early in the week gives the best selection." },
+        { "q": "Do you have a permanent store?", "a": "Eclipse runs rotating sample sales rather than a traditional store. In Los Angeles, most sales take place at 315 Robertson Blvd (West Hollywood). Each sale's location is on its event page." }
+      ]
+    },
+    {
+      "id": "admission",
+      "title": "Admission, RSVP and VIP",
+      "items": [
+        { "q": "Do I need to RSVP?", "a": "No, walk-ins are always welcome, space permitting. RSVPing is free and recommended: RSVP holders enter through a dedicated priority line. One RSVP per person." },
+        { "q": "Is there an entry fee?", "a": "No. Entry to all sales is free." },
+        { "q": "Can I bring a guest?", "a": "Yes. Each guest should RSVP individually so they get their own barcode and can use the priority line with you." },
+        { "q": "What is the VIP membership?", "a": "The Eclipse VIP membership costs $49 per year. Benefits: access to VIP previews before most sales open to the public (usually the evening before opening day), skip-the-line entry at in-store sales subject to venue capacity, 5% cashback on eligible online and in-store purchases to use on future orders, and additional members-only promotions. Join at eclipsesamplesales.com/pages/membership." },
+        { "q": "When is the VIP preview?", "a": "Most sales have a VIP preview the day before the public opening, usually from 4PM to 7PM local time. The exact date and time for each sale is on its event page. VIP members receive their preview access link by email. The preview link is private and is not shared publicly." },
+        { "q": "I am a VIP but did not receive the preview invitation", "a": "Check your spam folder and make sure you are using the email address linked to your membership. If you still cannot find it, contact us at contact@eclipse-official.com or call or text (646) 407-5409, Monday to Friday, 9AM to 6PM Eastern." }
+      ]
+    },
+    {
+      "id": "in-store",
+      "title": "At the sale",
+      "items": [
+        { "q": "Are there fitting rooms?", "a": "Most sales have no fitting rooms. Dress for easy try-ons. The event page states the setup for each sale." },
+        { "q": "Do I need to check my bag?", "a": "Yes. Coats and large bags must be checked at all in-store sales. Strollers can be checked at coat check or left by the front door." },
+        { "q": "What payment methods are accepted in store?", "a": "Credit and debit cards, Apple Pay and Google Pay. Cash is not accepted." },
+        { "q": "Can I return something I bought in store?", "a": "No. All in-store purchases are final sale, with no returns or exchanges." },
+        { "q": "Is there parking?", "a": "Parking depends on the venue. Details are included in your RSVP confirmation email when available. You can also contact us at contact@eclipse-official.com with the city." },
+        { "q": "Is the venue accessible?", "a": "Accessibility varies by venue. Please contact us at contact@eclipse-official.com or (646) 407-5409 with the sale you plan to visit and the team will confirm the details." },
+        { "q": "Can I put an item on hold?", "a": "No. Items cannot be put on hold: it is first come, first served." }
+      ]
+    },
+    {
+      "id": "products",
+      "title": "Products and pricing",
+      "items": [
+        { "q": "Which brands will be at the sale?", "a": "Each sale is dedicated to a brand or a curated multi-brand edit, listed on its event page. Brand lineups for future sales are revealed closer to each event on Instagram @eclipsesamplesale and on our mailing list. Past brands include Isabel Marant, A.P.C., IRO, ba&sh, The Kooples, Reformation, FARM Rio, Diptyque and Zadig et Voltaire." },
+        { "q": "What kind of merchandise is available?", "a": "It depends on the sale. Eclipse hosts apparel, shoes, accessories, home and bedding, travel, beauty and technology sales." },
+        { "q": "Are the items true samples?", "a": "Online, we sell production pieces unless stated otherwise. In-store sales feature both exclusive true samples and production pieces." },
+        { "q": "How are items priced?", "a": "Discounts typically range from 50 to 90% off original retail, depending on the brand and sale. Any further reductions during the week are decided by the brand. Eclipse cannot apply price adjustments retroactively." },
+        { "q": "Why did someone pay a different price for the same item?", "a": "Prices can change during a sale when a brand applies further reductions, and order-level discounts can also differ. If you believe you were charged incorrectly, contact contact@eclipse-official.com with your order number and receipt so the team can review it." },
+        { "q": "Will sold-out items be restocked?", "a": "Restocks are decided by the brand. Restocks are announced by email and on Instagram @eclipsesamplesale." },
+        { "q": "Do you charge sales tax?", "a": "Yes, sales tax is applied according to state law." },
+        { "q": "Do you offer gift cards?", "a": "Not at this time." }
+      ]
+    },
+    {
+      "id": "online-orders",
+      "title": "Online orders and shipping",
+      "items": [
+        { "q": "How do I check my order status?", "a": "Log in to your account on eclipsesamplesales.com. You receive a shipping confirmation email with tracking when your order ships. Check your spam folder if you have not received it." },
+        { "q": "How long does shipping take?", "a": "Orders ship directly from the brand. Most orders ship within 7 days, and you can expect delivery within 2 to 3 weeks at the latest. The estimated window is shown at checkout." },
+        { "q": "Do you ship internationally?", "a": "No. We ship to US addresses only." },
+        { "q": "Do you offer expedited shipping?", "a": "No, not at this time." },
+        { "q": "Can I change my shipping address?", "a": "Email contact@eclipse-official.com as soon as possible after ordering. If the order has not shipped yet, we may be able to update it. Address changes must be requested in writing." },
+        { "q": "Can you ship to a P.O. Box?", "a": "Yes." },
+        { "q": "Can I combine two orders to save on shipping?", "a": "No. Each order is processed and shipped separately." },
+        { "q": "Can I pick up my online order in store?", "a": "Generally no: brands ship orders from their own warehouses. If pickup is available for a specific sale, it is shown at checkout." },
+        { "q": "Can I place an order by phone?", "a": "You can get help placing an order by phone, Monday to Friday, 9AM to 6PM Eastern, at (646) 407-5409. Payment must be completed online." },
+        { "q": "My order is missing an item", "a": "Some orders ship in multiple packages, so first check whether a second shipment is on its way. If an item is truly missing, report it within 7 days of delivery to contact@eclipse-official.com with your order number and the missing item." },
+        { "q": "I received a wrong or damaged item", "a": "Report it within 7 days of delivery to contact@eclipse-official.com with your order number and a photo. We will replace it if available, or refund it with a prepaid return label." }
+      ]
+    },
+    {
+      "id": "returns",
+      "title": "Returns and cancellations",
+      "items": [
+        { "q": "What is your return policy?", "a": "All sales are final. For online orders, you can add Final Sale Return Coverage at checkout, which lets you return items for a refund or store credit. Return requests must be filed within 7 days of delivery through our customer portal." },
+        { "q": "Can I cancel my order?", "a": "No. Orders cannot be cancelled once placed." },
+        { "q": "Can I exchange for a different size?", "a": "No, unless you purchased Final Sale Return Coverage at checkout." }
+      ]
+    },
+    {
+      "id": "account",
+      "title": "Account and emails",
+      "items": [
+        { "q": "How do I join the mailing list?", "a": "Create an account at eclipsesamplesales.com. You will receive sale announcements, VIP preview news and restock alerts." },
+        { "q": "How do I unsubscribe?", "a": "Click Unsubscribe at the bottom of any of our emails. You will still receive order and shipping emails." },
+        { "q": "I am not receiving your emails", "a": "Check your spam folder and add contact@eclipse-official.com to your contacts. If that does not help, contact us and we will check your subscription." },
+        { "q": "Can I update my billing information after ordering?", "a": "No. Billing information cannot be changed after an order is confirmed." }
+      ]
+    },
+    {
+      "id": "contact",
+      "title": "Contact and partnerships",
+      "items": [
+        { "q": "How do I contact customer service?", "a": "Email contact@eclipse-official.com, or call or text (646) 407-5409, Monday to Friday, 9AM to 6PM Eastern." },
+        { "q": "I left something at a sale", "a": "Contact us at contact@eclipse-official.com or text (646) 407-5409 with the city, date and a description of the item. We will check with the venue team." },
+        { "q": "I want to share feedback about a sale", "a": "Email contact@eclipse-official.com with the location, date of your visit and what happened. The team reviews every message." },
+        { "q": "I am a journalist, creator or brand. How can we work together?", "a": "Email contact@eclipse-official.com with your request and, for creators, a link to your profile. Your message will be routed to the marketing and partnerships team." },
+        { "q": "Are you on social media?", "a": "Yes: Instagram and TikTok @eclipsesamplesale, and Facebook: Eclipse Sample Sale." }
+      ]
+    }
+  ]
+}

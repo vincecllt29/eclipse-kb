@@ -1,0 +1,54 @@
+{
+  "site_url": "https://eclipse-kb.netlify.app",
+  "brand": "Eclipse Sample Sales",
+  "website": "https://eclipsesamplesales.com",
+  "vip_url": "https://eclipsesamplesales.com/pages/membership",
+  "vip_price": "$49 per year",
+  "email": "contact@eclipse-official.com",
+  "phone": "(646) 407-5409",
+  "support_hours": "Monday to Friday, 9AM to 6PM Eastern",
+  "instagram": "@eclipsesamplesale",
+  "tiktok": "@eclipsesamplesale",
+  "facebook": "Eclipse Sample Sale",
+  "standard_event_rules": {
+    "admission": "Free entry. RSVP for priority access, one RSVP per person. Three lines, admitted in this order and subject to capacity: VIP members (skip the line with a valid Eclipse VIP membership), RSVP line (priority entry for registered guests), public walk-ins (admitted as space allows).",
+    "good_to_know": ["Coats and large bags must be checked.", "No fitting rooms: dress for easy try-ons.", "Shopping time may be limited during peak hours.", "Limited quantities: shop early for the best selection."],
+    "payment": "Credit and debit cards only (Apple Pay and Google Pay accepted). No cash.",
+    "policy": "All in-store sales are final. No exchanges or returns."
+  },
+  "locations": [
+    {
+      "id": "la-robertson",
+      "name": "Eclipse Sample Sale Los Angeles (West Hollywood)",
+      "address": "315 Robertson Blvd, Los Angeles, CA 90048",
+      "city": "Los Angeles",
+      "region": "CA",
+      "note": "Most Eclipse sales in Los Angeles take place at this address on Robertson Blvd, in West Hollywood."
+    },
+    {
+      "id": "coral-gables-miracle-mile",
+      "name": "Eclipse Sample Sale Coral Gables",
+      "address": "348 Miracle Mile, Coral Gables, FL 33134",
+      "city": "Coral Gables (Miami area)",
+      "region": "FL",
+      "note": "On Miracle Mile in Coral Gables."
+    },
+    {
+      "id": "dania-pointe",
+      "name": "Eclipse Sample Sale at Dania Pointe",
+      "address": "135 N. Pointe Drive, Suite 39, Dania Beach, FL 33004",
+      "city": "Dania Beach (Fort Lauderdale area)",
+      "region": "FL",
+      "note": "Inside the Dania Pointe shopping center."
+    },
+    {
+      "id": "naples-mercato",
+      "name": "Eclipse Sample Sale Naples",
+      "address": "9115 Strada Place, Suite 5120, Naples, FL 34108",
+      "city": "Naples",
+      "region": "FL",
+      "note": "At Mercato."
+    }
+  ],
+  "cities_served": ["Los Angeles", "New York", "Boston", "San Diego", "San Francisco", "Irvine", "Newport Beach", "Atlanta", "Austin", "Houston", "Washington DC", "Miami area (Coral Gables, Dania Beach)", "Naples", "Online"]
+}

@@ -1,0 +1,371 @@
+{
+  "synced_at": "2026-12-02T12:00:00-05:00",
+  "source": "Eventbrite (live and started series, next 30 days; drafts and test events excluded)",
+  "events": [
+    {
+      "id": "2004677016922",
+      "title": "Multi-Brand Luxury Sample Sale",
+      "brand": "Multi-Brand Luxury",
+      "city": "Los Angeles",
+      "location_id": "la-robertson",
+      "timezone": "PT",
+      "rsvp_url": "https://www.eventbrite.com/e/2004677016922?aff=crm",
+      "summary": "Designer handbags, ready-to-wear and shoes from leading European and international luxury houses. New merchandise is added throughout the sale.",
+      "vip_preview": {
+        "date": "2026-12-01",
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "days": [
+        {
+          "date": "2026-12-02",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-03",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-06",
+          "start": "10:00",
+          "end": "17:00"
+        }
+      ],
+      "categories": [
+        "Luxury handbags and small leather goods",
+        "Designer ready-to-wear for women and men",
+        "Shoes, boots and sandals",
+        "Outerwear and dresses",
+        "Scarves, belts and accessories",
+        "Watches"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2004724414690",
+      "title": "Reformation Sample Sale",
+      "brand": "Reformation",
+      "city": "Coral Gables",
+      "location_id": "coral-gables-miracle-mile",
+      "timezone": "ET",
+      "rsvp_url": "https://www.eventbrite.com/e/2004724414690?aff=crm",
+      "summary": "Reformation's signature dresses, denim and knitwear, plus samples and limited finds.",
+      "vip_preview": null,
+      "days": [
+        {
+          "date": "2026-11-30",
+          "start": "11:00",
+          "end": "19:00"
+        },
+        {
+          "date": "2026-12-01",
+          "start": "11:00",
+          "end": "19:00"
+        },
+        {
+          "date": "2026-12-02",
+          "start": "11:00",
+          "end": "19:00"
+        },
+        {
+          "date": "2026-12-03",
+          "start": "11:00",
+          "end": "19:00"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "11:00",
+          "end": "19:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "11:00",
+          "end": "19:00"
+        },
+        {
+          "date": "2026-12-06",
+          "start": "11:00",
+          "end": "19:00"
+        }
+      ],
+      "categories": [
+        "Signature dresses and skirts",
+        "Denim and jeans",
+        "Knitwear and sweaters",
+        "Tops and blouses",
+        "Outerwear and jackets",
+        "Samples and limited finds"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2004724841968",
+      "title": "Reformation Sample Sale",
+      "brand": "Reformation",
+      "city": "Los Angeles",
+      "location_id": "la-robertson",
+      "timezone": "PT",
+      "rsvp_url": "https://www.eventbrite.com/e/2004724841968?aff=crm",
+      "summary": "Dresses, denim and knits from the Los Angeles-based sustainable womenswear brand.",
+      "vip_preview": {
+        "date": "2026-12-08",
+        "start": "16:00",
+        "end": "19:00",
+        "rsvp_url": "https://www.eventbrite.com/e/2004724859019?aff=crm"
+      },
+      "days": [
+        {
+          "date": "2026-12-09",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-10",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-11",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-12",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-13",
+          "start": "10:00",
+          "end": "17:00"
+        }
+      ],
+      "categories": [
+        "Dresses: midi, mini and occasion styles",
+        "Tops, knits and sweaters",
+        "Denim",
+        "Skirts and pants",
+        "Outerwear and jackets",
+        "Shoes and accessories"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2004727959292",
+      "title": "FARM Rio Sample Sale",
+      "brand": "FARM Rio",
+      "city": "Coral Gables",
+      "location_id": "coral-gables-miracle-mile",
+      "timezone": "ET",
+      "rsvp_url": "https://www.eventbrite.com/e/2004727959292?aff=crm",
+      "summary": "Printed dresses, resort pieces and swim from the color-filled Rio de Janeiro brand.",
+      "vip_preview": {
+        "date": "2026-12-08",
+        "start": "16:00",
+        "end": "19:00",
+        "rsvp_url": "https://www.eventbrite.com/e/2004727975340?aff=crm"
+      },
+      "days": [
+        {
+          "date": "2026-12-09",
+          "start": "11:00",
+          "end": "19:00"
+        },
+        {
+          "date": "2026-12-10",
+          "start": "11:00",
+          "end": "19:00"
+        },
+        {
+          "date": "2026-12-11",
+          "start": "11:00",
+          "end": "19:00"
+        },
+        {
+          "date": "2026-12-12",
+          "start": "11:00",
+          "end": "19:00"
+        },
+        {
+          "date": "2026-12-13",
+          "start": "11:00",
+          "end": "19:00"
+        }
+      ],
+      "categories": [
+        "Printed maxi and midi dresses",
+        "Mini dresses and jumpsuits",
+        "Blouses and tops",
+        "Skirts and pants",
+        "Knitwear and outerwear",
+        "Swim and accessories"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2005050266321",
+      "title": "FARM Rio Sample Sale",
+      "brand": "FARM Rio",
+      "city": "Dania Beach",
+      "location_id": "dania-pointe",
+      "timezone": "ET",
+      "rsvp_url": "https://www.eventbrite.com/e/2005050266321?aff=crm",
+      "summary": "Printed dresses, resort pieces and swim from the color-filled Rio de Janeiro brand.",
+      "vip_preview": {
+        "date": "2026-12-08",
+        "start": "16:00",
+        "end": "19:00",
+        "rsvp_url": "https://www.eventbrite.com/e/2005050263312?aff=crm"
+      },
+      "days": [
+        {
+          "date": "2026-12-09",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-10",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-11",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-12",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-13",
+          "start": "11:00",
+          "end": "17:00"
+        }
+      ],
+      "categories": [
+        "Printed maxi and midi dresses",
+        "Mini dresses and jumpsuits",
+        "Blouses and tops",
+        "Skirts and pants",
+        "Knitwear and outerwear",
+        "Swim and accessories"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2004724506966",
+      "title": "Reformation Sample Sale",
+      "brand": "Reformation",
+      "city": "Naples",
+      "location_id": "naples-mercato",
+      "timezone": "ET",
+      "rsvp_url": "https://www.eventbrite.com/e/2004724506966?aff=crm",
+      "summary": "Reformation's signature dresses, denim and knitwear, plus samples and limited finds. At Mercato.",
+      "vip_preview": null,
+      "days": [
+        {
+          "date": "2026-12-15",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-16",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-17",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-18",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-20",
+          "start": "11:00",
+          "end": "17:00"
+        }
+      ],
+      "categories": [
+        "Signature dresses and skirts",
+        "Denim and jeans",
+        "Knitwear and sweaters",
+        "Tops and blouses",
+        "Outerwear and jackets",
+        "Samples and limited finds"
+      ],
+      "notes": [],
+      "vip_preview_none": true
+    },
+    {
+      "id": "2005478929464",
+      "title": "Naked Cashmere Sample Sale",
+      "brand": "Naked Cashmere",
+      "city": "Los Angeles",
+      "location_id": "la-robertson",
+      "timezone": "PT",
+      "rsvp_url": "https://www.eventbrite.com/e/2005478929464?aff=crm",
+      "summary": "Cashmere sweaters, loungewear and layers made from grade-A Mongolian cashmere.",
+      "vip_preview": null,
+      "days": [
+        {
+          "date": "2026-12-16",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-17",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-18",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-20",
+          "start": "10:00",
+          "end": "17:00"
+        }
+      ],
+      "categories": [
+        "Cashmere sweaters and cardigans",
+        "Loungewear sets and joggers",
+        "Wraps, scarves and accessories",
+        "Outerwear and layering pieces",
+        "Core colors and seasonal shades",
+        "Easy pieces for gifting"
+      ],
+      "notes": [],
+      "vip_preview_none": true
+    }
+  ]
+}
