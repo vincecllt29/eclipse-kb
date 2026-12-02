@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-02T12:00:00-05:00",
+  "synced_at": "2026-12-02T16:52:51-05:00",
   "source": "Eventbrite (live and started series, next 30 days; drafts and test events excluded)",
   "events": [
     {
@@ -62,7 +62,11 @@
       "timezone": "ET",
       "rsvp_url": "https://www.eventbrite.com/e/2004724414690?aff=crm",
       "summary": "Reformation's signature dresses, denim and knitwear, plus samples and limited finds.",
-      "vip_preview": null,
+      "vip_preview": {
+        "date": "2026-11-29",
+        "start": "16:00",
+        "end": "19:00"
+      },
       "days": [
         {
           "date": "2026-11-30",
@@ -122,8 +126,7 @@
       "vip_preview": {
         "date": "2026-12-08",
         "start": "16:00",
-        "end": "19:00",
-        "rsvp_url": "https://www.eventbrite.com/e/2004724859019?aff=crm"
+        "end": "19:00"
       },
       "days": [
         {
@@ -174,8 +177,7 @@
       "vip_preview": {
         "date": "2026-12-08",
         "start": "16:00",
-        "end": "19:00",
-        "rsvp_url": "https://www.eventbrite.com/e/2004727975340?aff=crm"
+        "end": "19:00"
       },
       "days": [
         {
@@ -226,8 +228,7 @@
       "vip_preview": {
         "date": "2026-12-08",
         "start": "16:00",
-        "end": "19:00",
-        "rsvp_url": "https://www.eventbrite.com/e/2005050263312?aff=crm"
+        "end": "19:00"
       },
       "days": [
         {
