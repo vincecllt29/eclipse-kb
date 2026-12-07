@@ -6,7 +6,8 @@ Static site published at https://eclipse-kb.netlify.app and read by the Klaviyo 
 
 | Data | Source | Who edits |
 |---|---|---|
-| Sales: dates, daily hours, address, VIP preview, categories | Eventbrite (live and started series; drafts, "[OLD – DELETE]" and "TEST" excluded) | Team, as today |
+| In-store sales: dates, daily hours, address, VIP preview, categories | Eventbrite (live and started series; drafts, "[OLD – DELETE]" and "TEST" excluded) | Team, as today |
+| Online sales (no Eventbrite): opening and closing time, description | Shopify "Sale Event" entries with location = online, stored in `events.json > online_sales` | Team, in Shopify |
 | FAQ (policies, VIP, shipping, contact) | Notion database "Agent FAQ (Klaviyo customer agent + KB site)", rows with Status = Live | Vincent / support |
 | Venues, contact details, standard event rules | `data/config.json` | Claude, on request |
 

@@ -58,6 +58,24 @@ const events = ev.events.map((e) => {
 
 const STATUS_LABEL = { "happening-now": "Happening now", upcoming: "Upcoming" };
 
+// ---------- online sales (from Shopify Sale Event entries, location = online) ----------
+// events.json > online_sales: [{ handle, brand, start (ISO UTC), end (ISO UTC), summary, shop_url }]
+const fmtParts = (iso, tz) => Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: tz, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(new Date(iso)).map((p) => [p.type, p.value]));
+const localDate = (iso, tz) => { const p = fmtParts(iso, tz); return `${p.year}-${p.month}-${p.day}`; };
+const localTime = (iso, tz) => { const p = fmtParts(iso, tz); return time(`${p.hour}:${p.minute}`); };
+const ET = "America/New_York", PT = "America/Los_Angeles";
+const online = (ev.online_sales || []).map((o) => {
+  const first = localDate(o.start, ET), last = localDate(o.end, PT);
+  const status = last < TODAY ? "ended" : first <= TODAY ? "happening-now" : "upcoming";
+  const title = `${o.brand} Online Sample Sale`;
+  const range = `${shortDate(first)} to ${shortDate(last)}, ${year(last)}`;
+  const slug = slugify(`${o.brand} online ${MON[d(first).getUTCMonth()]} ${year(first)}`);
+  const opens = `${longDate(first)} at ${localTime(o.start, ET)} ET (${localTime(o.start, PT)} PT)`;
+  const ends = `${longDate(last)} at ${localTime(o.end, PT)} PT`;
+  const shop = o.shop_url || `${cfg.website.replace(/\/$/, "")}/pages/sale-event/${o.handle}`;
+  return { ...o, online: true, title, first, last, status, range, slug, opens, ends, shop_url: shop, url: `${cfg.site_url}/events/${slug}/` };
+}).filter((o) => o.status !== "ended").sort((a, b) => (a.start < b.start ? -1 : 1));
+
 // ---------- layout ----------
 const NAV = [["/", "Home"], ["/events/", "Upcoming sales"], ["/locations/", "Locations"], ["/vip/", "VIP"], ["/faq/", "FAQ"], ["/contact/", "Contact"]];
 function page({ title, desc, pathName, body, jsonld }) {
@@ -123,6 +141,28 @@ ${e.vip_preview ? `<div class="meta">VIP preview: ${esc(longDate(e.vip_preview.d
 </div>`;
 }
 
+function onlineCard(o) {
+  return `<div class="card">
+<span class="badge ${o.status}">${STATUS_LABEL[o.status]}</span><span class="meta">${esc(o.range)} · Online</span>
+<h3><a class="title" href="/events/${o.slug}/">${esc(o.title)}</a></h3>
+<div class="meta">Opens ${esc(o.opens)}. Ends ${esc(o.ends)}.</div>
+<div class="meta"><a href="${esc(o.shop_url)}">Shop on eclipsesamplesales.com</a></div>
+</div>`;
+}
+
+function onlineJsonLd(o) {
+  return {
+    "@context": "https://schema.org", "@type": "Event",
+    name: o.title, description: o.summary,
+    startDate: new Date(o.start).toISOString(), endDate: new Date(o.end).toISOString(),
+    eventStatus: "https://schema.org/EventScheduled",
+    eventAttendanceMode: "https://schema.org/OnlineEventAttendanceMode",
+    location: { "@type": "VirtualLocation", url: o.shop_url },
+    organizer: { "@type": "Organization", name: cfg.brand, url: cfg.website },
+    url: o.url
+  };
+}
+
 function eventJsonLd(e) {
   return {
     "@context": "https://schema.org", "@type": "Event",
@@ -151,9 +191,9 @@ add("/", page({
   body: `<h1>${esc(cfg.brand)}: customer information</h1>
 <p class="lede">Official, up-to-date information on upcoming sales, VIP previews, locations, orders and policies. Event information is synced daily from our event listings. Today: ${esc(longDate(TODAY))}, ${year(TODAY)}.</p>
 <h2>Happening now</h2>
-${events.filter((e) => e.status === "happening-now").map(eventCard).join("") || "<p>No sale is open today.</p>"}
+${[...events.filter((e) => e.status === "happening-now").map(eventCard), ...online.filter((o) => o.status === "happening-now").map(onlineCard)].join("") || "<p>No sale is open today.</p>"}
 <h2>Coming up</h2>
-${events.filter((e) => e.status === "upcoming").map(eventCard).join("") || "<p>No upcoming sale has been announced yet. Join the mailing list at eclipsesamplesales.com to hear first.</p>"}
+${[...events.filter((e) => e.status === "upcoming").map(eventCard), ...online.filter((o) => o.status === "upcoming").map(onlineCard)].join("") || "<p>No upcoming sale has been announced yet. Join the mailing list at eclipsesamplesales.com to hear first.</p>"}
 <h2>Quick answers</h2>
 <ul>
 <li>Entry is free. RSVP for priority access; walk-ins welcome as space allows.</li>
@@ -168,11 +208,15 @@ add("/events/", page({
   title: "Upcoming sales", pathName: "/events/",
   desc: `Dates, daily hours, addresses and VIP previews for every upcoming ${cfg.brand} sale.`,
   body: `<h1>Upcoming sales</h1>
-<p class="lede">Every announced sale, with dates, daily hours, address and VIP preview. If a sale is not listed here, it has not been announced yet. Last synced ${esc(ev.synced_at.slice(0, 10))}.</p>
-${events.map(eventCard).join("") || "<p>No sale is currently announced.</p>"}
+<p class="lede">Every announced sale, in store and online, synced daily. In-store sales show dates, daily hours, address and VIP preview. If you are looking for a sale that is not listed, check <a href="${cfg.website}">eclipsesamplesales.com</a> or contact us. Last synced ${esc(ev.synced_at.slice(0, 10))}.</p>
+<h2>In-store sales</h2>
+${events.map(eventCard).join("") || "<p>No in-store sale is currently announced.</p>"}
+<h2>Online sales</h2>
+${online.map(onlineCard).join("") || "<p>No online sale is currently announced.</p>"}
 <h2>By city</h2>
 <table><tr><th>City</th><th>Sale</th><th>Dates</th></tr>
 ${events.map((e) => `<tr><td>${esc(e.city)}</td><td><a href="/events/${e.slug}/">${esc(e.title)}</a></td><td>${esc(e.range)}</td></tr>`).join("")}
+${online.map((o) => `<tr><td>Online</td><td><a href="/events/${o.slug}/">${esc(o.title)}</a></td><td>${esc(o.range)}</td></tr>`).join("")}
 </table>`
 }));
 
@@ -200,6 +244,24 @@ ${e.vip_preview ? `<div class="vip"><strong>VIP preview:</strong> ${esc(longDate
 <ul>${[...r.good_to_know, ...e.notes].map((n) => `<li>${esc(n)}</li>`).join("")}</ul>
 <h2>Payment and policies</h2>
 <ul><li>${esc(r.payment)}</li><li>${esc(r.policy)}</li></ul>`
+  }));
+}
+
+// Online sale pages
+for (const o of online) {
+  add(`/events/${o.slug}/`, page({
+    title: `${o.title} (${o.range})`, pathName: `/events/${o.slug}/`, jsonld: onlineJsonLd(o),
+    desc: `${o.title} on eclipsesamplesales.com, ${o.range}. Opening and closing times.`,
+    body: `<span class="badge ${o.status}">${STATUS_LABEL[o.status]}</span>
+<h1>${esc(o.title)}</h1>
+<p class="lede">${esc(o.summary)}</p>
+<h2>When</h2>
+<ul><li>Opens ${esc(o.opens)}</li><li>Ends ${esc(o.ends)}</li></ul>
+<p class="meta">Online only, there is no in-store event for this sale.</p>
+<h2>Where</h2>
+<p><a href="${esc(o.shop_url)}">Shop the sale on eclipsesamplesales.com</a></p>
+<h2>Good to know</h2>
+<ul><li>Limited quantities, while supplies last.</li><li>VIP members earn their 5% cashback on online orders. <a href="/vip/">VIP program</a></li><li>Shipping, returns and order questions: see the <a href="/faq/online-orders/">online orders FAQ</a> or write to ${esc(cfg.email)}.</li></ul>`
   }));
 }
 
@@ -287,14 +349,25 @@ const snippets = events.map((e) => ({
     `Event page: ${e.url}`
   ].join("\n")
 }));
+for (const o of online) snippets.push({
+  title: `Live event: ${o.title} (${o.range})`,
+  content: [
+    `${o.title}, hosted by ${cfg.brand} on eclipsesamplesales.com. Online only, no in-store event. Status: ${STATUS_LABEL[o.status]}.`,
+    `Online sale hours: opens ${o.opens}, ends ${o.ends}.`,
+    `What to expect: ${o.summary}`,
+    `Shop the sale: ${o.shop_url}`,
+    `Good to know: Limited quantities, while supplies last. VIP members earn their 5% cashback on online orders. For shipping, returns or order questions, see the online orders FAQ or write to ${cfg.email}.`
+  ].join("\n")
+});
 const byCity = {};
 for (const e of events) (byCity[e.city] ||= []).push(`${e.title} (${e.range}${e.vip_preview ? `, VIP preview ${shortDate(e.vip_preview.date)} ${time(e.vip_preview.start)} to ${time(e.vip_preview.end)} ${e.timezone}` : ""}) at ${e.loc.address}`);
 snippets.push({
   title: "Live event: Upcoming sales by city (overview)",
-  content: `Announced Eclipse sales as of ${longDate(TODAY)}, ${year(TODAY)}. Any sale or city not listed here has not been announced yet; never guess dates.\n` +
+  content: `Announced Eclipse sales as of ${longDate(TODAY)}, ${year(TODAY)}, in store and online, refreshed every morning from eclipsesamplesales.com and Eventbrite. If a shopper asks about a brand or sale that is not listed here, do not say it has not been announced: first check the website knowledge for a page at eclipsesamplesales.com/pages/sale-event/. If you still find nothing, say you don't have the dates yet, point to eclipsesamplesales.com and the newsletter, and offer to pass the question to the team. Never invent a date or time.\n` +
+    `Online sales: ${online.map((o) => `${o.brand} (opens ${o.opens}, ends ${o.ends}) ${o.shop_url}`).join("; ") || "none announced right now"}.\n` +
     Object.entries(byCity).map(([c, l]) => `${c}: ${l.join("; ")}.`).join("\n") +
     `\nFull list: ${cfg.site_url}/events/`
 });
 fs.writeFileSync(path.join(ROOT, "klaviyo-snippets.json"), JSON.stringify({ generated_for: TODAY, folder: "Live events (auto)", snippets }, null, 2));
 
-console.log(`Built ${Object.keys(files).length} pages, ${snippets.length} Klaviyo snippets for ${TODAY}. Events: ${events.map((e) => `${e.slug} [${e.status}]`).join(", ")}`);
+console.log(`Built ${Object.keys(files).length} pages, ${snippets.length} Klaviyo snippets for ${TODAY}. Events: ${[...events, ...online].map((e) => `${e.slug} [${e.status}]`).join(", ")}`);
