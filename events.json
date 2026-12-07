@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-07T10:41:55-05:00",
+  "synced_at": "2026-12-07T10:47:36-05:00",
   "source": "Eventbrite (live and started series, next 30 days; drafts and test events excluded)",
   "events": [
     {
@@ -255,6 +255,16 @@
       ],
       "notes": [],
       "vip_preview_none": true
+    }
+  ],
+  "online_sales": [
+    {
+      "handle": "commando",
+      "brand": "Commando",
+      "start": "2026-12-09T16:00:00Z",
+      "end": "2026-12-14T07:59:00Z",
+      "summary": "Discover the secret to flawless dressing with Commando. Shop innovative seamless intimates, second-skin underwear, sculpting shapewear, hosiery, and elevated ready-to-wear.",
+      "shop_url": "https://eclipsesamplesales.com/pages/sale-event/commando"
     }
   ]
 }
