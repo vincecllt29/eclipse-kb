@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-07T10:47:36-05:00",
+  "synced_at": "2026-12-08T06:58:00-05:00",
   "source": "Eventbrite (live and started series, next 30 days; drafts and test events excluded)",
   "events": [
     {
@@ -166,11 +166,6 @@
       "summary": "Reformation's signature dresses, denim and knitwear, plus samples and limited finds. At Mercato.",
       "vip_preview": null,
       "days": [
-        {
-          "date": "2026-12-15",
-          "start": "10:00",
-          "end": "18:00"
-        },
         {
           "date": "2026-12-16",
           "start": "10:00",
