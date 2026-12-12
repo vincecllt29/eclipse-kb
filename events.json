@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-11T06:56:00-05:00",
+  "synced_at": "2026-12-12T06:58:00-05:00",
   "source": "Eventbrite (live and started series, next 30 days; drafts and test events excluded)",
   "events": [
     {
@@ -205,13 +205,13 @@
     },
     {
       "id": "2005478929464",
-      "title": "Naked Cashmere Sample Sale",
-      "brand": "Naked Cashmere",
+      "title": "Naked Cashmere + Reformation Extended Sample Sale",
+      "brand": "Naked Cashmere + Reformation",
       "city": "Los Angeles",
       "location_id": "la-robertson",
       "timezone": "PT",
       "rsvp_url": "https://www.eventbrite.com/e/2005478929464?aff=crm",
-      "summary": "Cashmere sweaters, loungewear and layers made from grade-A Mongolian cashmere.",
+      "summary": "Cashmere sweaters and loungewear from Naked Cashmere, plus an extra week of Reformation dresses, denim and knits.",
       "vip_preview": null,
       "days": [
         {
@@ -241,12 +241,14 @@
         }
       ],
       "categories": [
-        "Cashmere sweaters and cardigans",
-        "Loungewear sets and joggers",
-        "Wraps, scarves and accessories",
-        "Outerwear and layering pieces",
-        "Core colors and seasonal shades",
-        "Easy pieces for gifting"
+        "Naked Cashmere: cashmere sweaters and cardigans",
+        "Naked Cashmere: loungewear sets and joggers",
+        "Naked Cashmere: wraps, scarves and accessories",
+        "Naked Cashmere: outerwear and layering pieces",
+        "Reformation: dresses (midi, mini and occasion styles)",
+        "Reformation: tops, knits and sweaters",
+        "Reformation: denim, skirts and pants",
+        "Reformation: outerwear, shoes and accessories"
       ],
       "notes": [],
       "vip_preview_none": true
