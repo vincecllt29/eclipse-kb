@@ -1,160 +1,7 @@
 {
-  "synced_at": "2026-12-13T06:56:00-05:00",
+  "synced_at": "2026-12-14T06:56:00-05:00",
   "source": "Eventbrite (live and started series, next 30 days; drafts and test events excluded)",
   "events": [
-    {
-      "id": "2004724841968",
-      "title": "Reformation Sample Sale",
-      "brand": "Reformation",
-      "city": "Los Angeles",
-      "location_id": "la-robertson",
-      "timezone": "PT",
-      "rsvp_url": "https://www.eventbrite.com/e/2004724841968?aff=crm",
-      "summary": "Dresses, denim and knits from the Los Angeles-based sustainable womenswear brand.",
-      "vip_preview": {
-        "date": "2026-12-08",
-        "start": "16:00",
-        "end": "19:00"
-      },
-      "days": [
-        {
-          "date": "2026-12-09",
-          "start": "10:00",
-          "end": "18:00"
-        },
-        {
-          "date": "2026-12-10",
-          "start": "10:00",
-          "end": "18:00"
-        },
-        {
-          "date": "2026-12-11",
-          "start": "10:00",
-          "end": "18:00"
-        },
-        {
-          "date": "2026-12-12",
-          "start": "10:00",
-          "end": "18:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "10:00",
-          "end": "17:00"
-        }
-      ],
-      "categories": [
-        "Dresses: midi, mini and occasion styles",
-        "Tops, knits and sweaters",
-        "Denim",
-        "Skirts and pants",
-        "Outerwear and jackets",
-        "Shoes and accessories"
-      ],
-      "notes": []
-    },
-    {
-      "id": "2004727959292",
-      "title": "FARM Rio Sample Sale",
-      "brand": "FARM Rio",
-      "city": "Coral Gables",
-      "location_id": "coral-gables-miracle-mile",
-      "timezone": "ET",
-      "rsvp_url": "https://www.eventbrite.com/e/2004727959292?aff=crm",
-      "summary": "Printed dresses, resort pieces and swim from the color-filled Rio de Janeiro brand.",
-      "vip_preview": {
-        "date": "2026-12-08",
-        "start": "16:00",
-        "end": "19:00"
-      },
-      "days": [
-        {
-          "date": "2026-12-09",
-          "start": "11:00",
-          "end": "19:00"
-        },
-        {
-          "date": "2026-12-10",
-          "start": "11:00",
-          "end": "19:00"
-        },
-        {
-          "date": "2026-12-11",
-          "start": "11:00",
-          "end": "19:00"
-        },
-        {
-          "date": "2026-12-12",
-          "start": "11:00",
-          "end": "19:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "11:00",
-          "end": "19:00"
-        }
-      ],
-      "categories": [
-        "Printed maxi and midi dresses",
-        "Mini dresses and jumpsuits",
-        "Blouses and tops",
-        "Skirts and pants",
-        "Knitwear and outerwear",
-        "Swim and accessories"
-      ],
-      "notes": []
-    },
-    {
-      "id": "2005050266321",
-      "title": "FARM Rio Sample Sale",
-      "brand": "FARM Rio",
-      "city": "Dania Beach",
-      "location_id": "dania-pointe",
-      "timezone": "ET",
-      "rsvp_url": "https://www.eventbrite.com/e/2005050266321?aff=crm",
-      "summary": "Printed dresses, resort pieces and swim from the color-filled Rio de Janeiro brand.",
-      "vip_preview": {
-        "date": "2026-12-08",
-        "start": "16:00",
-        "end": "19:00"
-      },
-      "days": [
-        {
-          "date": "2026-12-09",
-          "start": "10:00",
-          "end": "18:00"
-        },
-        {
-          "date": "2026-12-10",
-          "start": "10:00",
-          "end": "18:00"
-        },
-        {
-          "date": "2026-12-11",
-          "start": "10:00",
-          "end": "18:00"
-        },
-        {
-          "date": "2026-12-12",
-          "start": "10:00",
-          "end": "18:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "11:00",
-          "end": "17:00"
-        }
-      ],
-      "categories": [
-        "Printed maxi and midi dresses",
-        "Mini dresses and jumpsuits",
-        "Blouses and tops",
-        "Skirts and pants",
-        "Knitwear and outerwear",
-        "Swim and accessories"
-      ],
-      "notes": []
-    },
     {
       "id": "2004724506966",
       "title": "Reformation Sample Sale",
@@ -252,16 +99,78 @@
       ],
       "notes": [],
       "vip_preview_none": true
+    },
+    {
+      "id": "2006679654866",
+      "title": "PopFlex Sample Sale",
+      "brand": "PopFlex",
+      "city": "Irvine",
+      "location_id": "irvine-technology-drive",
+      "timezone": "PT",
+      "rsvp_url": "https://www.eventbrite.com/e/2006679654866?aff=crm",
+      "summary": "Leggings, sports bras and workout dresses from Cassey Ho's ballet-inspired women's activewear brand, in Orange County for the first time.",
+      "vip_preview": {
+        "date": "2027-01-08",
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "days": [
+        {
+          "date": "2027-01-09",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-10",
+          "start": "10:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2027-01-11",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-12",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-13",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-14",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-15",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-16",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-17",
+          "start": "10:00",
+          "end": "17:00"
+        }
+      ],
+      "categories": [
+        "Leggings and flare pants",
+        "Sports bras and tops",
+        "Skorts and athletic dresses",
+        "Jackets and outerwear",
+        "Sets and loungewear",
+        "Bags and accessories"
+      ],
+      "notes": []
     }
   ],
-  "online_sales": [
-    {
-      "handle": "commando",
-      "brand": "Commando",
-      "start": "2026-12-09T16:00:00Z",
-      "end": "2026-12-14T07:59:00Z",
-      "summary": "Discover the secret to flawless dressing with Commando. Shop innovative seamless intimates, second-skin underwear, sculpting shapewear, hosiery, and elevated ready-to-wear.",
-      "shop_url": "https://eclipsesamplesales.com/pages/sale-event/commando"
-    }
-  ]
+  "online_sales": []
 }

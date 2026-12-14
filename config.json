@@ -48,6 +48,14 @@
       "city": "Naples",
       "region": "FL",
       "note": "At Mercato."
+    },
+    {
+      "id": "irvine-technology-drive",
+      "name": "Eclipse Sample Sale Irvine",
+      "address": "81 Technology Drive West, Irvine, CA 92618",
+      "city": "Irvine",
+      "region": "CA",
+      "note": "On Technology Drive West in Irvine (Orange County)."
     }
   ],
   "cities_served": ["Los Angeles", "New York", "Boston", "San Diego", "San Francisco", "Irvine", "Newport Beach", "Atlanta", "Austin", "Houston", "Washington DC", "Miami area (Coral Gables, Dania Beach)", "Naples", "Online"]
