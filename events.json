@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-14T06:56:00-05:00",
+  "synced_at": "2026-12-15T06:56:00-05:00",
   "source": "Eventbrite (live and started series, next 30 days; drafts and test events excluded)",
   "events": [
     {
@@ -168,6 +168,57 @@
         "Jackets and outerwear",
         "Sets and loungewear",
         "Bags and accessories"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2006794240595",
+      "title": "Reformation Sample Sale",
+      "brand": "Reformation",
+      "city": "Irvine",
+      "location_id": "irvine-technology-drive",
+      "timezone": "PT",
+      "rsvp_url": "https://www.eventbrite.com/e/2006794240595?aff=crm",
+      "summary": "Dresses, denim and knits from the LA-based sustainable womenswear brand, back in Irvine for five days.",
+      "vip_preview": {
+        "date": "2027-01-19",
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "days": [
+        {
+          "date": "2027-01-20",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-21",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-22",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-23",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-24",
+          "start": "10:00",
+          "end": "17:00"
+        }
+      ],
+      "categories": [
+        "Dresses: midi, mini and occasion styles",
+        "Tops, knits and sweaters",
+        "Denim",
+        "Skirts and pants",
+        "Outerwear and jackets",
+        "Shoes and accessories"
       ],
       "notes": []
     }
