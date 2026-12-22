@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-21T06:57:00-05:00",
+  "synced_at": "2026-12-22T06:55:00-05:00",
   "source": "Eventbrite (live and started series, next 30 days; drafts and test events excluded)",
   "events": [
     {
@@ -177,6 +177,62 @@
         "Skirts and pants",
         "Outerwear and jackets",
         "Shoes and accessories"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2007601302539",
+      "title": "AllSaints Sample Sale",
+      "brand": "AllSaints",
+      "city": "Los Angeles",
+      "location_id": "la-robertson",
+      "timezone": "PT",
+      "rsvp_url": "https://www.eventbrite.com/e/2007601302539?aff=crm",
+      "summary": "Leather jackets, outerwear and draped knitwear for women and men from the London-born brand, in West Hollywood for six days.",
+      "vip_preview": {
+        "date": "2027-01-25",
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "days": [
+        {
+          "date": "2027-01-26",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-27",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-28",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-29",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-30",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-31",
+          "start": "10:00",
+          "end": "17:00"
+        }
+      ],
+      "categories": [
+        "Leather jackets, skirts and pants",
+        "Shearling jackets and outerwear",
+        "Knitwear and sweatshirts",
+        "Dresses, from knit to maxi",
+        "Denim, shirts and tees",
+        "Women's and men's styles"
       ],
       "notes": []
     }
