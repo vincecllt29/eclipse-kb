@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-22T06:55:00-05:00",
+  "synced_at": "2026-12-23T06:55:56-05:00",
   "source": "Eventbrite (live and started series, next 30 days; drafts and test events excluded)",
   "events": [
     {
@@ -237,5 +237,14 @@
       "notes": []
     }
   ],
-  "online_sales": []
+  "online_sales": [
+    {
+      "handle": "agua-bendita",
+      "brand": "Agua Bendita",
+      "start": "2026-12-26T16:00:00Z",
+      "end": "2027-01-01T07:59:00Z",
+      "summary": "Escape to paradise with Agua Bendita. Discover vibrant swimwear, statement dresses, breezy separates, and colorful resortwear featuring intricate details and signature handcrafted prints.",
+      "shop_url": "https://eclipsesamplesales.com/pages/sale-event/agua-bendita"
+    }
+  ]
 }
