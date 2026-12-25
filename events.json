@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-25T06:56:11-05:00",
+  "synced_at": "2026-12-25T16:26:35-05:00",
   "source": "Eventbrite (live and started series, next 30 days; drafts and test events excluded)",
   "events": [
     {
@@ -233,6 +233,57 @@
         "Dresses, from knit to maxi",
         "Denim, shirts and tees",
         "Women's and men's styles"
+      ],
+      "notes": []
+    },
+    {
+      "id": "2007906916639",
+      "title": "Beyond Yoga Sample Sale",
+      "brand": "Beyond Yoga",
+      "city": "Irvine",
+      "location_id": "irvine-technology-drive",
+      "timezone": "PT",
+      "rsvp_url": "https://www.eventbrite.com/e/2007906916639?aff=crm",
+      "summary": "Leggings, sports bras and matching sets from the Los Angeles activewear brand known for its buttery-soft Spacedye leggings, in sizes XS to 4X.",
+      "vip_preview": {
+        "date": "2027-01-26",
+        "start": "16:00",
+        "end": "19:00"
+      },
+      "days": [
+        {
+          "date": "2027-01-27",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-28",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-29",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-30",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-31",
+          "start": "10:00",
+          "end": "17:00"
+        }
+      ],
+      "categories": [
+        "Leggings in solids, prints and Spacedye",
+        "Sports bras and tanks",
+        "Knit tops and bodysuits",
+        "Joggers, pants, shorts and skirts",
+        "Sweatshirts, sweaters and outerwear",
+        "Dresses and matching sets"
       ],
       "notes": []
     }
